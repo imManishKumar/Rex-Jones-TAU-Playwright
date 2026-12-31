@@ -1,0 +1,52 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e6]:
+    - generic [ref=f1e7]:
+      - link [ref=f1e9] [cursor=pointer]:
+        - /url: /
+        - img "Rex Jones II" [ref=f1e10]
+      - heading "Login" [level=2] [ref=f1e12]
+      - generic [ref=f1e13]:
+        - paragraph [ref=f1e14]: "Username: Success"
+        - paragraph [ref=f1e15]: "Password: Success3400"
+      - generic [ref=f1e16]:
+        - group [ref=f1e17]:
+          - paragraph [ref=f1e19]: Username
+          - textbox "Username" [ref=f1e21]
+        - group [ref=f1e23]:
+          - paragraph [ref=f1e25]: Password
+          - textbox "Password" [ref=f1e27]
+    - generic [ref=f1e29]:
+      - button "Login" [ref=f1e30] [cursor=pointer]
+      - link "Forgot your password?" [ref=f1e32] [cursor=pointer]:
+        - /url: /forgot-password
+      - generic [ref=f1e33]:
+        - link [ref=f1e34] [cursor=pointer]:
+          - /url: http://facebook.com/JonesRexII
+          - img "facebook" [ref=f1e35]
+        - link [ref=f1e36] [cursor=pointer]:
+          - /url: http://x.com/RexJonesII
+          - img "twitter" [ref=f1e37]
+        - link [ref=f1e38] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/rexjones34
+          - img "linkedin" [ref=f1e39]
+        - link [ref=f1e40] [cursor=pointer]:
+          - /url: https://www.youtube.com/@RexJonesII
+          - img "youtube" [ref=f1e41]
+        - link [ref=f1e42] [cursor=pointer]:
+          - /url: https://github.com/RexJonesII?tab=repositories
+          - img "github" [ref=f1e43]
+      - generic [ref=f1e44]:
+        - paragraph [ref=f1e45]: Rex Jones II
+        - paragraph [ref=f1e46]: © Rex Jones II, Inc. All rights reserved.
+        - paragraph [ref=f1e47]:
+          - text: Developed by
+          - link "jayantkumar314@gmail.com" [ref=f1e48] [cursor=pointer]:
+            - /url: mailto:jayantkumar314@gmail.com
+  - alert [ref=f1e49]
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"

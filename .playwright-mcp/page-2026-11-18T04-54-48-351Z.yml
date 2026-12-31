@@ -1,0 +1,54 @@
+- generic [ref=e2]:
+  - banner:
+    - generic [ref=e3]:
+      - link "Skip to Content" [ref=e4] [cursor=pointer]:
+        - /url: "#page"
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Rex Jones II" [ref=e11] [cursor=pointer]:
+            - /url: /
+          - navigation [ref=e14]:
+            - link "About" [ref=e16] [cursor=pointer]:
+              - /url: /
+            - link "Books" [ref=e18] [cursor=pointer]:
+              - /url: /books
+            - link "Contact" [ref=e20] [cursor=pointer]:
+              - /url: "#contact-form"
+            - link "Practice App" [ref=e22] [cursor=pointer]:
+              - /url: https://ui.rexjones2.com/
+        - link "COURSES" [ref=e25] [cursor=pointer]:
+          - /url: /courses
+  - main [ref=e26]:
+    - generic [ref=e27]:
+      - paragraph [ref=e28]: "We couldn't find the page you were looking for. This is either because:"
+      - list [ref=e29]:
+        - listitem [ref=e30]: There is an error in the URL entered into your web browser. Please check the URL and try again.
+        - listitem [ref=e31]: The page you are looking for has been moved or deleted.
+      - paragraph [ref=e32]:
+        - text: You can return to our homepage by
+        - link "clicking here" [ref=e33] [cursor=pointer]:
+          - /url: /
+        - text: ", or you can try searching for the content you are seeking by"
+        - link "clicking here" [ref=e34] [cursor=pointer]:
+          - /url: /search
+        - text: .
+  - contentinfo [ref=e35]:
+    - generic [ref=e41]:
+      - navigation [ref=e47]:
+        - link "LinkedIn" [ref=e48] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/rexjones34
+        - link "YouTube" [ref=e53] [cursor=pointer]:
+          - /url: https://www.youtube.com/@RexJonesII
+        - link "X" [ref=e58] [cursor=pointer]:
+          - /url: https://x.com/RexJonesII
+      - heading [level=4] [ref=e68]:
+        - link "Courses" [ref=e69] [cursor=pointer]:
+          - /url: /courses
+        - text: "|"
+        - link "Books" [ref=e70] [cursor=pointer]:
+          - /url: /books
+        - text: "|"
+        - link "Practice App" [ref=e71] [cursor=pointer]:
+          - /url: https://ui.rexjones2.com/
+      - button "Contact" [ref=e77] [cursor=pointer]
+      - paragraph [ref=e83]: © Rex Jones II. All rights reserved.

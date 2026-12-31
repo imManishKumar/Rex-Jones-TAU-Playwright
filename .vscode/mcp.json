@@ -1,0 +1,24 @@
+{
+  "servers": {
+    "playwright-test": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "playwright",
+        "run-test-mcp-server"
+      ]
+    },
+      "inflectra-spira": {
+      "type": "stdio",
+      "command": "/Users/manish/.venvs/spira-mcp/bin/python",
+      "args": ["-m", "mcp_server_spira"],
+      "env": {
+        "INFLECTRA_SPIRA_BASE_URL": "https://demo-in.spiraservice.net/test-og",
+        "INFLECTRA_SPIRA_USERNAME": "administrator",
+        "INFLECTRA_SPIRA_API_KEY": "{934E3217-7CF5-4FFF-9A6C-F8E4F6158FE2}"
+      }
+    }
+
+  },
+  "inputs": []
+}

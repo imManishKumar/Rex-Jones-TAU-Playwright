@@ -1,0 +1,192 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - img "Rex Jones II" [ref=f3e5]
+      - generic [ref=f3e6]:
+        - link "Courses" [ref=f3e7] [cursor=pointer]:
+          - /url: https://www.rexjones2.com/courses/
+        - link "Books" [ref=f3e8] [cursor=pointer]:
+          - /url: https://www.rexjones2.com/book/
+        - button "Logout" [ref=f3e9] [cursor=pointer]
+    - generic [ref=f3e10]:
+      - generic [ref=f3e12]:
+        - link "Practice Form" [ref=f3e14] [cursor=pointer]:
+          - /url: /practice-form
+        - link "Practice AUT" [ref=f3e16] [cursor=pointer]:
+          - /url: /practice-aut
+        - generic [ref=f3e17]:
+          - paragraph [ref=f3e18]: HTML Elements
+          - heading [level=2] [ref=f3e20]:
+            - link "Text Box" [ref=f3e21] [cursor=pointer]:
+              - /url: /text-box
+          - heading [level=2] [ref=f3e24]:
+            - link "Buttons" [ref=f3e25] [cursor=pointer]:
+              - /url: /buttons
+          - heading [level=2] [ref=f3e28]:
+            - link "Web Tables" [ref=f3e29] [cursor=pointer]:
+              - /url: /webtables
+          - heading [level=2] [ref=f3e32]:
+            - link "Multiple Checkboxes" [ref=f3e33] [cursor=pointer]:
+              - /url: /buttons-checkbox
+          - heading [level=2] [ref=f3e36]:
+            - link "Links" [ref=f3e37] [cursor=pointer]:
+              - /url: /links
+        - generic [ref=f3e39]:
+          - paragraph [ref=f3e40]: Date Picker / Select
+          - heading [level=2] [ref=f3e42]:
+            - link "Date Picker" [ref=f3e43] [cursor=pointer]:
+              - /url: /date-picker
+          - heading [level=2] [ref=f3e46]:
+            - link "Select Menu" [ref=f3e47] [cursor=pointer]:
+              - /url: /select-menu
+        - generic [ref=f3e49]:
+          - paragraph [ref=f3e50]: Dynamic Waits
+          - heading [level=2] [ref=f3e52]:
+            - link "Dynamic Properties" [ref=f3e53] [cursor=pointer]:
+              - /url: /dynamic-properties
+          - heading [level=2] [ref=f3e56]:
+            - link "Progress Bar" [ref=f3e57] [cursor=pointer]:
+              - /url: /progress-bar
+        - generic [ref=f3e59]:
+          - paragraph [ref=f3e60]: Dialogs, Alerts, Windows, Frames
+          - heading [level=2] [ref=f3e62]:
+            - link "Modal Dialogs" [ref=f3e63] [cursor=pointer]:
+              - /url: /modal-dialogs
+          - heading [level=2] [ref=f3e66]:
+            - link "Alerts" [ref=f3e67] [cursor=pointer]:
+              - /url: /alerts
+          - heading [level=2] [ref=f3e70]:
+            - link "Browser Windows" [ref=f3e71] [cursor=pointer]:
+              - /url: /browser-windows
+          - heading [level=2] [ref=f3e74]:
+            - link "IFrames" [ref=f3e75] [cursor=pointer]:
+              - /url: /frames
+        - generic [ref=f3e77]:
+          - paragraph [ref=f3e78]: Actions
+          - heading [level=2] [ref=f3e80]:
+            - link "Slider" [ref=f3e81] [cursor=pointer]:
+              - /url: /slider
+          - heading [level=2] [ref=f3e84]:
+            - link "Droppable" [ref=f3e85] [cursor=pointer]:
+              - /url: /droppable
+          - heading [level=2] [ref=f3e88]:
+            - link "Tool Tip" [ref=f3e89] [cursor=pointer]:
+              - /url: /tool-tips
+          - heading [level=2] [ref=f3e92]:
+            - link "Keyboard" [ref=f3e93] [cursor=pointer]:
+              - /url: /keyboard
+        - link "Shadow DOM" [ref=f3e96] [cursor=pointer]:
+          - /url: /shadow-dom
+        - link "Upload & Download" [ref=f3e98] [cursor=pointer]:
+          - /url: /upload-download
+        - generic [ref=f3e99]:
+          - paragraph [ref=f3e100]: Book Store Application
+          - heading [level=2] [ref=f3e102]:
+            - link "Login" [ref=f3e103] [cursor=pointer]:
+              - /url: /bookstore-login
+          - heading [level=2] [ref=f3e106]:
+            - link "Logout" [ref=f3e107] [cursor=pointer]:
+              - /url: /bookstore-logout
+          - heading [level=2] [ref=f3e110]:
+            - link "Add User" [ref=f3e111] [cursor=pointer]:
+              - /url: /add-user
+          - heading [level=2] [ref=f3e114]:
+            - link "Search Users" [ref=f3e115] [cursor=pointer]:
+              - /url: /users
+          - heading [level=2] [ref=f3e118]:
+            - link "Add Book" [ref=f3e119] [cursor=pointer]:
+              - /url: /add-book
+          - heading [level=2] [ref=f3e122]:
+            - link "Search Books" [ref=f3e123] [cursor=pointer]:
+              - /url: /books
+          - heading [level=2] [ref=f3e126]:
+            - link "Book Store API" [ref=f3e127] [cursor=pointer]:
+              - /url: https://api.rexjones2.com/api
+      - generic [ref=f3e130]:
+        - generic [ref=f3e131]:
+          - heading "Practice Form" [level=2] [ref=f3e132]
+          - paragraph [ref=f3e133]: Student Registration Form
+        - generic [ref=f3e135]:
+          - generic [ref=f3e136]:
+            - group [ref=f3e137]:
+              - paragraph [ref=f3e139]:
+                - text: First name
+                - generic [ref=f3e140]: "*"
+              - textbox "First name" [ref=f3e142]
+            - group [ref=f3e144]:
+              - paragraph [ref=f3e146]:
+                - text: Last name
+                - generic [ref=f3e147]: "*"
+              - textbox "Last name" [ref=f3e149]
+          - generic [ref=f3e151]:
+            - paragraph [ref=f3e152]:
+              - text: Gender
+              - generic [ref=f3e153]: "*"
+            - generic [ref=f3e155]:
+              - generic [ref=f3e156]:
+                - radio "Male" [ref=f3e157]
+                - text: Male
+              - generic [ref=f3e158]:
+                - radio "Female" [ref=f3e159]
+                - text: Female
+              - generic [ref=f3e160]:
+                - radio "Other" [ref=f3e161]
+                - text: Other
+          - group [ref=f3e162]:
+            - paragraph [ref=f3e164]: Mobile(10 Digits)
+            - textbox "Mobile(10 Digits)" [ref=f3e166]:
+              - /placeholder: "Mobile(10 Digits) "
+          - group [ref=f3e168]:
+            - paragraph [ref=f3e170]: Email
+            - textbox "Email" [ref=f3e172]:
+              - /placeholder: "Email "
+          - generic [ref=f3e174]:
+            - paragraph [ref=f3e175]: Date of birth
+            - textbox [ref=f3e178]
+          - group [ref=f3e179]:
+            - paragraph [ref=f3e181]: Current Address
+            - textbox "Current Address" [ref=f3e182]
+          - generic [ref=f3e183]:
+            - paragraph [ref=f3e184]:
+              - text: Programming language
+              - generic [ref=f3e185]: "*"
+            - generic [ref=f3e186]:
+              - checkbox "Java" [ref=f3e187]
+              - generic [ref=f3e188]: Java
+            - generic [ref=f3e189]:
+              - checkbox "Python" [ref=f3e190]
+              - generic [ref=f3e191]: Python
+            - generic [ref=f3e192]:
+              - checkbox "JavaScript" [ref=f3e193]
+              - generic [ref=f3e194]: JavaScript
+            - generic [ref=f3e195]:
+              - checkbox "TypeScript" [ref=f3e196]
+              - generic [ref=f3e197]: TypeScript
+            - generic [ref=f3e198]:
+              - checkbox "C#" [ref=f3e199]
+              - generic [ref=f3e200]: C#
+          - generic [ref=f3e201]:
+            - paragraph [ref=f3e202]: Country
+            - combobox [ref=f3e203]:
+              - option "Select Country:" [selected]
+              - option "India"
+              - option "Canada"
+              - option "USA"
+          - generic [ref=f3e204]:
+            - generic [ref=f3e205]:
+              - paragraph [ref=f3e206]: State / Province
+              - combobox [ref=f3e207]:
+                - option "Select State / Province:" [selected]
+            - generic [ref=f3e208]:
+              - paragraph [ref=f3e209]: City / County
+              - combobox [ref=f3e210]:
+                - option "Select City / County:" [selected]
+          - button "Submit" [ref=f3e212] [cursor=pointer]
+  - alert [ref=f3e213]
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"

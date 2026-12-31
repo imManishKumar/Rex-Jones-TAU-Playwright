@@ -1,0 +1,113 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - img "Rex Jones II" [ref=f2e5]
+      - generic [ref=f2e6]:
+        - link "Courses" [ref=f2e7] [cursor=pointer]:
+          - /url: https://www.rexjones2.com/courses/
+        - link "Books" [ref=f2e8] [cursor=pointer]:
+          - /url: https://www.rexjones2.com/book/
+        - button "Logout" [ref=f2e9] [cursor=pointer]
+    - generic [ref=f2e10]:
+      - generic [ref=f2e12]:
+        - link "Practice Form" [ref=f2e14] [cursor=pointer]:
+          - /url: /practice-form
+        - link "Practice AUT" [ref=f2e16] [cursor=pointer]:
+          - /url: /practice-aut
+        - generic [ref=f2e17]:
+          - paragraph [ref=f2e18]: HTML Elements
+          - heading [level=2] [ref=f2e20]:
+            - link "Text Box" [ref=f2e21] [cursor=pointer]:
+              - /url: /text-box
+          - heading [level=2] [ref=f2e24]:
+            - link "Buttons" [ref=f2e25] [cursor=pointer]:
+              - /url: /buttons
+          - heading [level=2] [ref=f2e28]:
+            - link "Web Tables" [ref=f2e29] [cursor=pointer]:
+              - /url: /webtables
+          - heading [level=2] [ref=f2e32]:
+            - link "Multiple Checkboxes" [ref=f2e33] [cursor=pointer]:
+              - /url: /buttons-checkbox
+          - heading [level=2] [ref=f2e36]:
+            - link "Links" [ref=f2e37] [cursor=pointer]:
+              - /url: /links
+        - generic [ref=f2e39]:
+          - paragraph [ref=f2e40]: Date Picker / Select
+          - heading [level=2] [ref=f2e42]:
+            - link "Date Picker" [ref=f2e43] [cursor=pointer]:
+              - /url: /date-picker
+          - heading [level=2] [ref=f2e46]:
+            - link "Select Menu" [ref=f2e47] [cursor=pointer]:
+              - /url: /select-menu
+        - generic [ref=f2e49]:
+          - paragraph [ref=f2e50]: Dynamic Waits
+          - heading [level=2] [ref=f2e52]:
+            - link "Dynamic Properties" [ref=f2e53] [cursor=pointer]:
+              - /url: /dynamic-properties
+          - heading [level=2] [ref=f2e56]:
+            - link "Progress Bar" [ref=f2e57] [cursor=pointer]:
+              - /url: /progress-bar
+        - generic [ref=f2e59]:
+          - paragraph [ref=f2e60]: Dialogs, Alerts, Windows, Frames
+          - heading [level=2] [ref=f2e62]:
+            - link "Modal Dialogs" [ref=f2e63] [cursor=pointer]:
+              - /url: /modal-dialogs
+          - heading [level=2] [ref=f2e66]:
+            - link "Alerts" [ref=f2e67] [cursor=pointer]:
+              - /url: /alerts
+          - heading [level=2] [ref=f2e70]:
+            - link "Browser Windows" [ref=f2e71] [cursor=pointer]:
+              - /url: /browser-windows
+          - heading [level=2] [ref=f2e74]:
+            - link "IFrames" [ref=f2e75] [cursor=pointer]:
+              - /url: /frames
+        - generic [ref=f2e77]:
+          - paragraph [ref=f2e78]: Actions
+          - heading [level=2] [ref=f2e80]:
+            - link "Slider" [ref=f2e81] [cursor=pointer]:
+              - /url: /slider
+          - heading [level=2] [ref=f2e84]:
+            - link "Droppable" [ref=f2e85] [cursor=pointer]:
+              - /url: /droppable
+          - heading [level=2] [ref=f2e88]:
+            - link "Tool Tip" [ref=f2e89] [cursor=pointer]:
+              - /url: /tool-tips
+          - heading [level=2] [ref=f2e92]:
+            - link "Keyboard" [ref=f2e93] [cursor=pointer]:
+              - /url: /keyboard
+        - link "Shadow DOM" [ref=f2e96] [cursor=pointer]:
+          - /url: /shadow-dom
+        - link "Upload & Download" [ref=f2e98] [cursor=pointer]:
+          - /url: /upload-download
+        - generic [ref=f2e99]:
+          - paragraph [ref=f2e100]: Book Store Application
+          - heading [level=2] [ref=f2e102]:
+            - link "Login" [ref=f2e103] [cursor=pointer]:
+              - /url: /bookstore-login
+          - heading [level=2] [ref=f2e106]:
+            - link "Logout" [ref=f2e107] [cursor=pointer]:
+              - /url: /bookstore-logout
+          - heading [level=2] [ref=f2e110]:
+            - link "Add User" [ref=f2e111] [cursor=pointer]:
+              - /url: /add-user
+          - heading [level=2] [ref=f2e114]:
+            - link "Search Users" [ref=f2e115] [cursor=pointer]:
+              - /url: /users
+          - heading [level=2] [ref=f2e118]:
+            - link "Add Book" [ref=f2e119] [cursor=pointer]:
+              - /url: /add-book
+          - heading [level=2] [ref=f2e122]:
+            - link "Search Books" [ref=f2e123] [cursor=pointer]:
+              - /url: /books
+          - heading [level=2] [ref=f2e126]:
+            - link "Book Store API" [ref=f2e127] [cursor=pointer]:
+              - /url: https://api.rexjones2.com/api
+      - heading "Home Page" [level=2] [ref=f2e130]
+  - alert [ref=f2e131]
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"

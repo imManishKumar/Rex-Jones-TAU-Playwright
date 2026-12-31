@@ -1,0 +1,266 @@
+- generic [ref=e1]:
+  - generic [aria-hidden] [ref=e2]:
+    - generic [ref=e6]:
+      - link [ref=e323] [cursor=pointer]:
+        - /url: https://www.rexjones2.com/courses/
+        - text: Courses
+      - link [ref=e324] [cursor=pointer]:
+        - /url: https://www.rexjones2.com/book/
+        - text: Books
+      - link [ref=e325] [cursor=pointer]:
+        - /url: /login
+        - text: Login
+    - generic [ref=e10]:
+      - generic [ref=e12]:
+        - link [ref=e326] [cursor=pointer]:
+          - /url: /practice-form
+          - text: Practice Form
+        - link [ref=e327] [cursor=pointer]:
+          - /url: /practice-aut
+          - text: Practice AUT
+        - generic [ref=e17]:
+          - paragraph [ref=e18]: HTML Elements
+          - heading [level=2] [ref=e328]:
+            - link [ref=e329] [cursor=pointer]:
+              - /url: /text-box
+              - generic [ref=e22]: Text Box
+          - heading [level=2] [ref=e330]:
+            - link [ref=e331] [cursor=pointer]:
+              - /url: /buttons
+              - generic [ref=e26]: Buttons
+          - heading [level=2] [ref=e332]:
+            - link [ref=e333] [cursor=pointer]:
+              - /url: /webtables
+              - generic [ref=e30]: Web Tables
+          - heading [level=2] [ref=e334]:
+            - link [ref=e335] [cursor=pointer]:
+              - /url: /buttons-checkbox
+              - generic [ref=e34]: Multiple Checkboxes
+          - heading [level=2] [ref=e336]:
+            - link [ref=e337] [cursor=pointer]:
+              - /url: /links
+              - generic [ref=e38]: Links
+        - generic [ref=e39]:
+          - paragraph [ref=e40]: Date Picker / Select
+          - heading [level=2] [ref=e338]:
+            - link [ref=e339] [cursor=pointer]:
+              - /url: /date-picker
+              - generic [ref=e44]: Date Picker
+          - heading [level=2] [ref=e340]:
+            - link [ref=e341] [cursor=pointer]:
+              - /url: /select-menu
+              - generic [ref=e48]: Select Menu
+        - generic [ref=e49]:
+          - paragraph [ref=e50]: Dynamic Waits
+          - heading [level=2] [ref=e342]:
+            - link [ref=e343] [cursor=pointer]:
+              - /url: /dynamic-properties
+              - generic [ref=e54]: Dynamic Properties
+          - heading [level=2] [ref=e344]:
+            - link [ref=e345] [cursor=pointer]:
+              - /url: /progress-bar
+              - generic [ref=e58]: Progress Bar
+        - generic [ref=e59]:
+          - paragraph [ref=e60]: Dialogs, Alerts, Windows, Frames
+          - heading [level=2] [ref=e346]:
+            - link [ref=e347] [cursor=pointer]:
+              - /url: /modal-dialogs
+              - generic [ref=e64]: Modal Dialogs
+          - heading [level=2] [ref=e348]:
+            - link [ref=e349] [cursor=pointer]:
+              - /url: /alerts
+              - generic [ref=e68]: Alerts
+          - heading [level=2] [ref=e350]:
+            - link [ref=e351] [cursor=pointer]:
+              - /url: /browser-windows
+              - generic [ref=e72]: Browser Windows
+          - heading [level=2] [ref=e352]:
+            - link [ref=e353] [cursor=pointer]:
+              - /url: /frames
+              - generic [ref=e76]: IFrames
+        - generic [ref=e77]:
+          - paragraph [ref=e78]: Actions
+          - heading [level=2] [ref=e354]:
+            - link [ref=e355] [cursor=pointer]:
+              - /url: /slider
+              - generic [ref=e82]: Slider
+          - heading [level=2] [ref=e356]:
+            - link [ref=e357] [cursor=pointer]:
+              - /url: /droppable
+              - generic [ref=e86]: Droppable
+          - heading [level=2] [ref=e358]:
+            - link [ref=e359] [cursor=pointer]:
+              - /url: /tool-tips
+              - generic [ref=e90]: Tool Tip
+          - heading [level=2] [ref=e360]:
+            - link [ref=e361] [cursor=pointer]:
+              - /url: /keyboard
+              - generic [ref=e94]: Keyboard
+        - link [ref=e362] [cursor=pointer]:
+          - /url: /shadow-dom
+          - text: Shadow DOM
+        - link [ref=e363] [cursor=pointer]:
+          - /url: /upload-download
+          - text: Upload & Download
+        - generic [ref=e99]:
+          - paragraph [ref=e100]: Book Store Application
+          - heading [level=2] [ref=e364]:
+            - link [ref=e365] [cursor=pointer]:
+              - /url: /bookstore-login
+              - generic [ref=e104]: Login
+          - heading [level=2] [ref=e366]:
+            - link [ref=e367] [cursor=pointer]:
+              - /url: /bookstore-logout
+              - generic [ref=e108]: Logout
+          - heading [level=2] [ref=e368]:
+            - link [ref=e369] [cursor=pointer]:
+              - /url: /add-user
+              - generic [ref=e112]: Add User
+          - heading [level=2] [ref=e370]:
+            - link [ref=e371] [cursor=pointer]:
+              - /url: /users
+              - generic [ref=e116]: Search Users
+          - heading [level=2] [ref=e372]:
+            - link [ref=e373] [cursor=pointer]:
+              - /url: /add-book
+              - generic [ref=e120]: Add Book
+          - heading [level=2] [ref=e374]:
+            - link [ref=e375] [cursor=pointer]:
+              - /url: /books
+              - generic [ref=e124]: Search Books
+          - heading [level=2] [ref=e376]:
+            - link [ref=e377] [cursor=pointer]:
+              - /url: https://api.rexjones2.com/api
+              - generic [ref=e128]: Book Store API
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - heading [level=2] [ref=e378]: Practice Form
+          - paragraph [ref=e133]: Student Registration Form
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - group [ref=e137]:
+              - paragraph [ref=e139]:
+                - text: First name
+                - generic [ref=e140]: "*"
+              - textbox [ref=e379]:
+                - /placeholder: First name
+                - text: Aarav
+            - group [ref=e144]:
+              - paragraph [ref=e146]:
+                - text: Last name
+                - generic [ref=e147]: "*"
+              - textbox [ref=e380]:
+                - /placeholder: Last name
+                - text: Sharma
+          - generic [ref=e151]:
+            - paragraph [ref=e152]:
+              - text: Gender
+              - generic [ref=e153]: "*"
+            - generic [ref=e155]:
+              - generic [ref=e156]:
+                - radio [checked] [ref=e381]
+                - text: Male
+              - generic [ref=e158]:
+                - radio [ref=e382]
+                - text: Female
+              - generic [ref=e160]:
+                - radio [ref=e383]
+                - text: Other
+          - group [ref=e162]:
+            - paragraph [ref=e164]: Mobile(10 Digits)
+            - textbox [ref=e384]:
+              - /placeholder: "Mobile(10 Digits) "
+              - text: "9876543210"
+          - group [ref=e168]:
+            - paragraph [ref=e170]: Email
+            - textbox [ref=e385]:
+              - /placeholder: "Email "
+              - text: aarav.sharma@example.com
+          - generic [ref=e174]:
+            - paragraph [ref=e175]: Date of birth
+            - textbox [ref=e178]: 15 January, 2000
+          - group [ref=e179]:
+            - paragraph [ref=e181]: Current Address
+            - textbox [ref=e386]:
+              - /placeholder: Current Address
+              - text: 42 MG Road, Bengaluru
+          - generic [ref=e183]:
+            - paragraph [ref=e184]:
+              - text: Programming language
+              - generic [ref=e185]: "*"
+            - generic [ref=e186]:
+              - checkbox [ref=e387]
+              - generic [ref=e188]: Java
+            - generic [ref=e189]:
+              - checkbox [ref=e388]
+              - generic [ref=e191]: Python
+            - generic [ref=e192]:
+              - checkbox [ref=e389]
+              - generic [ref=e194]: JavaScript
+            - generic [ref=e195]:
+              - checkbox [checked] [ref=e390]
+              - generic [ref=e197]: TypeScript
+            - generic [ref=e198]:
+              - checkbox [ref=e391]
+              - generic [ref=e200]: C#
+          - generic [ref=e201]:
+            - paragraph [ref=e202]: Country
+            - combobox [ref=e203]
+          - generic [ref=e204]:
+            - generic [ref=e205]:
+              - paragraph [ref=e206]: State / Province
+              - combobox [ref=e207]
+            - generic [ref=e208]:
+              - paragraph [ref=e209]: City / County
+              - combobox [ref=e210]
+          - button [ref=e392] [cursor=pointer]: Submit
+  - alert [ref=e213]
+  - generic:
+    - region "Notifications-top"
+    - region "Notifications-top-left"
+    - region "Notifications-top-right"
+    - region "Notifications-bottom-left"
+    - region "Notifications-bottom"
+    - region "Notifications-bottom-right"
+  - dialog "Thanks for submitting the form" [ref=e395]:
+    - banner [ref=e396]: Thanks for submitting the form
+    - button "Close" [active] [ref=e397] [cursor=pointer]
+    - table "Thanks for submitting the form" [ref=e402]:
+      - caption [ref=e403]: Thanks for submitting the form
+      - rowgroup [ref=e404]:
+        - row [ref=e405]:
+          - columnheader "Label" [ref=e406]
+          - columnheader "Values" [ref=e407]
+      - rowgroup [ref=e408]:
+        - row [ref=e409]:
+          - cell "Student Name" [ref=e410]
+          - cell "Aarav Sharma" [ref=e411]
+        - row [ref=e412]:
+          - cell "Student Email" [ref=e413]
+          - cell "aarav.sharma@example.com" [ref=e414]
+        - row [ref=e415]:
+          - cell "Gender" [ref=e416]
+          - cell "Male" [ref=e417]
+        - row [ref=e418]:
+          - cell "Mobile" [ref=e419]
+          - cell "9876543210" [ref=e420]
+        - row [ref=e421]:
+          - cell "Date of Birth" [ref=e422]
+          - cell "15 January, 2000" [ref=e423]
+        - row [ref=e424]:
+          - cell "Address" [ref=e425]
+          - cell "42 MG Road, Bengaluru" [ref=e426]
+        - row [ref=e427]:
+          - cell "Programming Language" [ref=e428]
+          - cell "TypeScript" [ref=e429]
+        - row [ref=e430]:
+          - cell "Country" [ref=e431]
+          - cell "India" [ref=e432]
+        - row [ref=e433]:
+          - cell "State / Province" [ref=e434]
+          - cell "Karnataka" [ref=e435]
+        - row [ref=e436]:
+          - cell "City / County" [ref=e437]
+          - cell "Bengaluru" [ref=e438]
+    - contentinfo [ref=e439]:
+      - button "Close" [ref=e440] [cursor=pointer]
